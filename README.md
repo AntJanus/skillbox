@@ -289,6 +289,7 @@ Domains: web-app UI, marketing/landing, data visualization, and terminal/TUI. Ev
 
 **Use when:**
 - Picking a ready-made palette for an app, brand, chart, or terminal
+- Theming an app with a subject — eight character themes, 21 brand-scale themes, and twelve page palettes in named visual styles
 - Building a new palette from scratch (OKLCH scales, harmony schemes)
 - Applying a palette to real components — buttons, badges, callouts, links, validation states
 - Setting up light & dark mode (dark mode ≠ inversion; elevation = lighter; neutral hue is a per-mode decision)

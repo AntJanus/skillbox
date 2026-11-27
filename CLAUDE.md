@@ -31,7 +31,7 @@ Verified against `skills/` on 2026-11-11. Versions come from each SKILL.md's `me
 |---|---|---|
 | `ai-features` | 2.0.0 | Propose, mock and set up AI features for an existing app (local or hosted models) |
 | `code-review` | 3.0.0 | Multi-agent review of local changes, writes REVIEW.md |
-| `color-system` | 2.0.0 | Palettes, dark mode, contrast, chart and TUI color |
+| `color-system` | 2.1.0 | Palettes, dark mode, contrast, chart and TUI color |
 | `deep-research` | 3.0.0 | Multi-source web research with cited synthesis |
 | `discuss` | 2.0.0 | Slash-only conversation mode (`disable-model-invocation: true`) |
 | `generate-skill` | 7.0.0 | Interactive SKILL.md builder — the authoring spec |

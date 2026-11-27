@@ -5,7 +5,7 @@ license: MIT
 argument-hint: "[ui | marketing | dataviz | tui | contrast | palette-name]"
 metadata:
   author: Antonin Januska
-  version: "2.0.0"
+  version: "2.1.0"
   tags: [color, palette, design, accessibility, dark-mode, data-viz, theme]
 ---
 
@@ -19,12 +19,15 @@ A curated library of ready-to-use color palettes (light + dark) across four doma
 
 ## Navigation
 
-The index and role contract below answer "which palette" on their own. Load one reference file when the task needs its payload — not all four.
+The index and role contract below answer "which palette" on their own. Load one reference file when the task needs its payload, not all of them.
 
 | Load | When |
 |---|---|
 | [references/carbon.md](references/carbon.md) | Building a page or artifact that must use Carbon — read this file only; it holds Carbon's roles, dashboard kit and triads in both modes |
 | [references/palettes.md](references/palettes.md) | You need hex values for any other palette — the four domains, light + dark; the fill/subtle/emphasis triads; the 12-step scales behind Dusk, Driftwood and Meadow |
+| [references/app-themes.md](references/app-themes.md) | The app has a subject and wants a character theme — eight role-complete themes with triads, both modes |
+| [references/scale-themes.md](references/scale-themes.md) | The theme goes in as a 10-step brand scale (Mantine-style), or the UI needs gain/loss colors |
+| [references/page-palettes.md](references/page-palettes.md) | Coloring a site, blog or landing page in a named visual style |
 | [references/contrast.md](references/contrast.md) | Verifying WCAG/APCA thresholds, colorblind safety, or debugging a pair that fails |
 | [references/build-your-own.md](references/build-your-own.md) | No library palette fits and you're generating a new scale (the OKLCH recipe) |
 | [references/theory.md](references/theory.md) | Choosing a harmony scheme, or justifying a color-space / scale decision |
@@ -46,11 +49,23 @@ Generated from 12-step OKLCH scales, which ship alongside their roles so they ca
 - **Driftwood** — deep marine primary on warm sand neutrals, clay accent. The one that swings its neutrals cool in dark mode.
 - **Meadow** — muted sage primary, old-gold accent, warm bone neutrals. The softest of the set; restful rather than confident.
 
+Character themes from shipped apps, role-complete with their triads already solved, in [references/app-themes.md](references/app-themes.md). Reach for one when the app has a subject and a neutral dashboard palette would read as generic:
+- **Tournament Hall** (brass on bottle green) · **Walnut** (wood tones) · **Cobalt** (blue with gold trim) — games, scoreboards, hobby apps.
+- **Heirloom** (oak green on parchment) · **Sepia** (walnut and faded teal) · **Orchard** (blossom pink, leaf green) — archives, records, albums.
+- **Journal** (pen blue on cream, six identity inks) · **Notebook** (navy ink on cream, eight highlighter pairs) — diaries, notes, wikis. Both keep dark mode warm.
+
+Scale themes, in [references/scale-themes.md](references/scale-themes.md) — a 10-step brand scale plus neutrals, no status colors of their own:
+- **Skin set** — fifteen loud identities for launchers, games and consumer surfaces (Arcade Cabinet, Jukebox, Night Drive, Pocket, Text Mode and ten more).
+- **Instrument set** — Score · Rosewood · Silver: an accent and a page tint over stock library neutrals.
+- **Signed-value set** — Glass · Amber Terminal · Ledger: `gain` / `loss` roles for money, deltas and scores.
+
 ### Marketing / Landing — light + dark, hero gradients
 - **Sunbloom** — refined coral/amber warmth. Approachable consumer/creator brands.
 - **Tidewater** — teal/sage. Fintech, wellness, B2B trust.
 - **Obsidian & Gold** — near-black + metallic gold. Premium, luxury, agency.
 - **Paper & Ink** — warm paper + ink black + one terracotta accent. Blogs, long-form, portfolios.
+
+Page palettes in a named visual style, in [references/page-palettes.md](references/page-palettes.md) — grounds, text, rule and accents, no gradients or status colors: Swiss Red · Risograph · Bauhaus · Synthwave · Solarpunk · Dark Academia · Art Deco · Blueprint · Nordic Noir · Cinematic · Survey Map · Deep Space.
 
 ### Data Viz — colorblind-aware, warm/cool earthy
 - **Categorical:** Lunar Valley ⭐ *(default)* · Hearthstead · Vintage Warm · Glass Wall · Okabe-Ito *(use when CVD-safety is a hard requirement)*
@@ -60,7 +75,7 @@ Generated from 12-step OKLCH scales, which ship alongside their roles so they ca
 ### Terminal / TUI — 16-ANSI + bg/fg/cursor/selection
 - Solarized Dark · Nord · Catppuccin Mocha · Catppuccin Latte *(the one light scheme)* · Dracula · Tokyo Night
 
-→ **Full hex tables:** Carbon in [references/carbon.md](references/carbon.md), every other palette in [references/palettes.md](references/palettes.md)
+→ **Full hex tables:** Carbon in [references/carbon.md](references/carbon.md); the themes and page palettes in the three files linked above; every other palette in [references/palettes.md](references/palettes.md)
 
 ## Semantic roles (the contract)
 
@@ -87,7 +102,7 @@ UI palettes fill these roles. Map intent to a role, then the role to a hex.
 | `{c}-subtle-border` | Border around that background | `--bs-{c}-border-subtle` | — |
 | `link` | The brand hue as text on `surface` | (split in v6) | — |
 
-Ready-made triads for all nine UI palettes are in palettes.md, except Carbon's, which are in carbon.md. Dark-mode fills are light hues, so their labels are the palette's *darkest* neutral, not white.
+Ready-made triads for all nine UI palettes are in palettes.md, except Carbon's, which are in carbon.md; the eight character themes carry theirs in app-themes.md. Dark-mode fills are light hues, so their labels are the palette's *darkest* neutral, not white.
 
 Data-viz palettes instead provide ordered color **lists** (categorical = distinct series; sequential = low→high ramp; diverging = warm↔cool with a neutral midpoint). TUI schemes provide the 16 ANSI slots plus 4 special roles.
 
