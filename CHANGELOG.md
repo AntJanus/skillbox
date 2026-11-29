@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [11.1.0] - 2026-11-28
+
+color-system gains themes from recent app and site designs, then sheds the near-duplicates among them and in its older palettes. It ends at 2.2.0 with five character themes, nineteen scale themes and ten page palettes, each with a recomputed table of its weakest contrast case. No other skill changes.
+
 ### Changed
 
 - **color-system** (2.0.0 → 2.1.0): 41 themes from recent app and site designs, in three new reference files so `palettes.md` does not grow. `references/app-themes.md` holds eight role-complete character themes with their triads in both modes (Tournament Hall, Walnut, Cobalt, Heirloom, Sepia, Orchard, Journal with six identity inks, Notebook with eight highlighter pairs). `references/scale-themes.md` holds 21 themes defined as a 10-step brand scale plus neutrals: a fifteen-theme skin set, the instrument set (Score, Rosewood, Silver) and the signed-value set (Glass, Amber Terminal, Ledger) with `gain` / `loss` roles. `references/page-palettes.md` holds twelve page palettes in named visual styles, from Swiss Red to Deep Space. Every text, label and control-edge pair was computed from the published hexes, and each file states its weakest measured case. The measurement also gives each file its labelling rule: a white label fails on every dark-mode fill, so dark fills take the dark ground as their label. `SKILL.md` gains three Navigation rows and index entries. The description is unchanged, so `EVAL.md` is too.
@@ -1127,7 +1131,8 @@ When creating a release:
 
 ---
 
-[Unreleased]: https://github.com/antjanus/skillbox/compare/v11.0.0...HEAD
+[Unreleased]: https://github.com/antjanus/skillbox/compare/v11.1.0...HEAD
+[11.1.0]: https://github.com/antjanus/skillbox/compare/v11.0.0...v11.1.0
 [11.0.0]: https://github.com/antjanus/skillbox/compare/v10.8.0...v11.0.0
 [10.8.0]: https://github.com/antjanus/skillbox/compare/v10.7.0...v10.8.0
 [10.7.0]: https://github.com/antjanus/skillbox/compare/v10.6.0...v10.7.0
