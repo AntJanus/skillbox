@@ -1,18 +1,18 @@
 # Scale Themes — a brand scale plus neutrals (light + dark)
 
-Twenty-one themes that are defined the way component libraries take a theme: one 10-step brand scale (0 lightest, 9 darkest), a 10-step dark-mode neutral scale, and a handful of light-mode surface values. They drop straight into Mantine's `colors` tuples, and into any system that reads a numbered scale.
+Nineteen themes that are defined the way component libraries take a theme: one 10-step brand scale (0 lightest, 9 darkest), a 10-step dark-mode neutral scale, and a handful of light-mode surface values. They drop straight into Mantine's `colors` tuples, and into any system that reads a numbered scale.
 
 They are lighter than the role-complete themes in [app-themes.md](app-themes.md): **none ships status colors or triads.** Take `success` / `warning` / `error` from a role-complete palette of the same temperature, or build them with [build-your-own.md](build-your-own.md), and solve each against this theme's grounds before using it.
 
 | Set | Themes | What it adds |
 |---|---|---|
-| [Skin set](#skin-set--fifteen-themes) | 15 | Loud, decorative identities for launchers, games and consumer surfaces |
-| [Instrument set](#instrument-set--score-rosewood-silver) | 3 | An accent scale and a page tint over the library's stock neutrals |
+| [Skin set](#skin-set--fourteen-themes) | 14 | Loud, decorative identities for launchers, games and consumer surfaces |
+| [Instrument set](#instrument-set--score-silver) | 2 | An accent scale and a page tint over the library's stock neutrals |
 | [Signed-value set](#signed-value-set--glass-amber-terminal-ledger) | 3 | `gain` / `loss` roles for money, deltas and scores |
 
 ---
 
-## Skin set — fifteen themes
+## Skin set — fourteen themes
 
 | Theme | Character |
 |---|---|
@@ -20,7 +20,6 @@ They are lighter than the role-complete themes in [app-themes.md](app-themes.md)
 | Big Wheel | pink on cream with purple ink |
 | Blades | lime green on grey-green |
 | Channel Grid | sky blue on near-white |
-| Corkboard | pinned-note red on cork cream |
 | Cross Bar | light blue on cool blue-grey |
 | Jukebox | signal red on cream |
 | Live Tiles | flat magenta on pure white |
@@ -53,7 +52,6 @@ They are lighter than the role-complete themes in [app-themes.md](app-themes.md)
 | Big Wheel | `#fff1f8` | `#ffdcee` | `#ffbadf` | `#ff8fcb` | `#ff62b6` | `#f0379f` | `#d7208b` | `#c2127a` | `#98095c` | `#6b0541` |
 | Blades | `#f1fbe8` | `#dcf6c4` | `#c2ee9b` | `#a4e46d` | `#84d940` | `#5cc218` | `#47a312` | `#2f7d0c` | `#235f0a` | `#184207` |
 | Channel Grid | `#ecf8fd` | `#cdeafa` | `#a6dcf7` | `#78caf3` | `#4cbaf0` | `#28acee` | `#1295d8` | `#0b72a6` | `#095a85` | `#07425f` |
-| Corkboard | `#fdf0ed` | `#f9d9d2` | `#f3b9ac` | `#ec9484` | `#e56f58` | `#d94f36` | `#be3d27` | `#9c2f1e` | `#7a2417` | `#581a10` |
 | Cross Bar | `#ebf7ff` | `#d0ecff` | `#a6dcff` | `#74c6ff` | `#44aaf5` | `#2589e0` | `#1b6ec2` | `#1a579c` | `#164380` | `#112f5c` |
 | Jukebox | `#fff0ee` | `#fdd8d3` | `#f9b4ab` | `#f48a7e` | `#ee6556` | `#e0392b` | `#c52a1d` | `#a51f12` | `#821810` | `#5c110b` |
 | Live Tiles | `#fff0f8` | `#ffd9ee` | `#ffb3dc` | `#ff85c6` | `#ff56ac` | `#f43f9a` | `#ea1a85` | `#d80073` | `#98005a` | `#6b003f` |
@@ -73,7 +71,6 @@ They are lighter than the role-complete themes in [app-themes.md](app-themes.md)
 | Big Wheel | `#f4effd` | `#d3c9ec` | `#b0a4d4` | `#6f6397` | `#413766` | `#2d2550` | `#201a3d` | `#150f2e` | `#0e0a20` | `#07041a` |
 | Blades | `#f1f5ef` | `#cfd8c9` | `#a9b6a1` | `#6b7a63` | `#3a4534` | `#2b3427` | `#202820` | `#151b13` | `#0e130c` | `#080b07` |
 | Channel Grid | `#f0f5f7` | `#cbd7dc` | `#a3b4bc` | `#5f747e` | `#36454c` | `#283339` | `#1f282d` | `#161d21` | `#0f1417` | `#090c0e` |
-| Corkboard | `#f7eddc` | `#e3d5bd` | `#c4b49a` | `#8f7d65` | `#5a4a38` | `#443628` | `#34291e` | `#251c14` | `#1a130d` | `#110c08` |
 | Cross Bar | `#eef3fb` | `#cbd6ea` | `#a2b1cb` | `#64769a` | `#364563` | `#27334f` | `#1b2540` | `#111830` | `#0a1024` | `#050917` |
 | Jukebox | `#f8f0fc` | `#e0d1ee` | `#bda8d6` | `#8d76ac` | `#57467f` | `#3d2f63` | `#2c2150` | `#1d1639` | `#140f2a` | `#0b0719` |
 | Live Tiles | `#ffffff` | `#e5e5e5` | `#b8b8b8` | `#8c8c8c` | `#454545` | `#2e2e2e` | `#1f1f1f` | `#050505` | `#030303` | `#010101` |
@@ -93,7 +90,6 @@ They are lighter than the role-complete themes in [app-themes.md](app-themes.md)
 | Big Wheel | `#fff7ea` | `#1d1236` | `#5a4a78` | `#e4d3bf` |
 | Blades | `#eef2ee` | `#14210d` | `#4b5c40` | `#c9d2c5` |
 | Channel Grid | `#f4f9fc` | `#10222d` | `#475d6b` | `#c9dde8` |
-| Corkboard | `#fbf5e8` | `#2a1d12` | `#6b5638` | `#d9c9a8` |
 | Cross Bar | `#edf4fb` | `#0e1f36` | `#42566f` | `#c3d3e6` |
 | Jukebox | `#fdf4e3` | `#33191a` | `#6c4743` | `#e8d2b6` |
 | Live Tiles | `#ffffff` | `#000000` | `#595959` | `#cfcfcf` |
@@ -105,7 +101,7 @@ They are lighter than the role-complete themes in [app-themes.md](app-themes.md)
 | Spotlight | `#eef0fb` | `#15162f` | `#50537a` | `#cdd0ea` |
 | Text Mode | `#c0c0c0` | `#0a0a20` | `#3a3a68` | `#808080` |
 
-**What was measured** (all fifteen themes; the last column is the weakest case)
+**What was measured** (all fourteen themes; the last column is the weakest case)
 
 | Pair | Floor | Lowest measured | Where |
 |---|---|---|---|
@@ -115,21 +111,20 @@ They are lighter than the role-complete themes in [app-themes.md](app-themes.md)
 | white label on brand 7 | 4.5:1 | 5.04:1 | Live Tiles, light |
 | dark 0 on dark 7 or dark 6 | 4.5:1 | 11.40:1 | Retro Desktop, dark |
 | dark 2 on dark 7 or dark 6 | 4.5:1 | 5.13:1 | Text Mode, dark |
-| brand 4 as text on dark 7 or dark 6 | 4.5:1 | 4.55:1 | Corkboard, dark |
-| dark 7 label on brand 4 | 4.5:1 | 5.38:1 | Corkboard, dark |
+| brand 4 as text on dark 7 or dark 6 | 4.5:1 | 4.60:1 | Spotlight, dark |
+| dark 7 label on brand 4 | 4.5:1 | 5.41:1 | Jukebox, dark |
 
-A white label on the dark-mode fill fails in all fifteen (best 3.17:1, worst 1.23:1). Brand 4 is a light, neon step, so its label is the dark body color. A library that defaults filled buttons to white text needs that overridden (Mantine: `autoContrast`).
+A white label on the dark-mode fill fails in all fourteen (best 3.17:1, worst 1.23:1). Brand 4 is a light, neon step, so its label is the dark body color. A library that defaults filled buttons to white text needs that overridden (Mantine: `autoContrast`).
 
 ---
 
-## Instrument set — Score, Rosewood, Silver
+## Instrument set — Score, Silver
 
-Three themes that change only the accent and the page tint. Text, borders and surfaces stay the component library's stock neutrals, which is what makes them cheap to add to an existing app.
+Two themes that change only the accent and the page tint. Text, borders and surfaces stay the component library's stock neutrals, which is what makes them cheap to add to an existing app.
 
 | Theme | Character | Fill (light / dark) | Page tint light | Page tint dark |
 |---|---|---|---|---|
 | Score | near-black ink on a cool grey page, like printed music | step 7 `#161a21` / step 6 `#4e5663` | `#f6f7f9` | `#161a21` |
-| Rosewood | amber on a warm off-white page, like a fretboard | step 7 `#b45309` / step 7 `#b45309` | `#fcf8f3` | `#1e1915` |
 | Silver | flute blue on a cool off-white page | step 7 `#1d5fa8` / step 7 `#1d5fa8` | `#f5f8fb` | `#151a21` |
 
 **Brand scales**
@@ -137,16 +132,15 @@ Three themes that change only the accent and the page tint. Text, borders and su
 | Theme | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Score | `#f6f7f9` | `#eef0f3` | `#dde1e6` | `#c3c9d1` | `#a7b0bd` | `#8d949e` | `#4e5663` | `#161a21` | `#11151b` | `#0b0e12` |
-| Rosewood | `#fff8eb` | `#fff3e0` | `#fde3b8` | `#f9c98a` | `#f0a050` | `#e08a2e` | `#c96f12` | `#b45309` | `#8a3f00` | `#6b3100` |
 | Silver | `#eef5fd` | `#e8f1fb` | `#cfe1f6` | `#a9c9ee` | `#6ea8e8` | `#4a8bd6` | `#2f73c0` | `#1d5fa8` | `#164a84` | `#10325a` |
 
-Score's ink is near black, so two things differ from the other two. Its dark-mode fill is step 6, a lighter slate, because step 7 is the page itself. And its links are not ink: they use Silver's blue, `#1d5fa8` in light mode and `#a9c9ee` in dark. Score also replaces the stock dark neutrals with a cooled scale:
+Score's ink is near black, so two things differ from Silver. Its dark-mode fill is step 6, a lighter slate, because step 7 is the page itself. And its links are not ink: they use Silver's blue, `#1d5fa8` in light mode and `#a9c9ee` in dark. Score also replaces the stock dark neutrals with a cooled scale:
 
 | Theme | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Score dark neutrals | `#d5dbe3` | `#b4bcc8` | `#8f98a6` | `#5d6573` | `#3b424d` | `#2c333d` | `#1f242c` | `#161a21` | `#11151b` | `#0b0e12` |
 
-Measured: a white label on the fill clears 4.5:1 in all six cases (lowest 5.02:1, Rosewood light), and Score's link clears it on the page in both modes (lowest 6.02:1). Two dark-mode fills sit close to their page: Score at 2.36:1 and Silver at 2.71:1, under the 3:1 a control edge needs. The label still identifies the button, but give those two a visible border if the button has no label.
+Measured: a white label on the fill clears 4.5:1 in all four cases (lowest 6.45:1, Silver light), and Score's link clears it on the page in both modes (lowest 6.02:1). Both dark-mode fills sit close to their page: Score at 2.36:1 and Silver at 2.71:1, under the 3:1 a control edge needs. The label still identifies the button, but give them a visible border if the button has no label.
 
 ---
 

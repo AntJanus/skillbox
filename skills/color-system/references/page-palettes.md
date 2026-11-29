@@ -1,6 +1,6 @@
-# Page Palettes — twelve styles for sites and landing pages (light + dark)
+# Page Palettes — ten styles for sites and landing pages (light + dark)
 
-Twelve palettes taken from finished page designs, each built around a named visual style. They are for content pages: a blog, a portfolio, a landing page, a one-off report. Each gives the page grounds, two text values, a rule color and one or more accents, in both modes. They do not carry status colors or triads; for an application UI use [app-themes.md](app-themes.md) or [palettes.md](palettes.md).
+Ten palettes taken from finished page designs, each built around a named visual style. They are for content pages: a blog, a portfolio, a landing page, a one-off report. Each gives the page grounds, two text values, a rule color and one or more accents, in both modes. They do not carry status colors or triads; for an application UI use [app-themes.md](app-themes.md) or [palettes.md](palettes.md).
 
 Most pair with a specific type treatment and lose character without it, so read the one-line description as part of the palette.
 
@@ -12,26 +12,24 @@ Most pair with a specific type treatment and lose character without it, so read 
 | [Synthwave](#synthwave) | dark | neon pink and cyan on midnight purple; a pastel lilac day mode |
 | [Solarpunk](#solarpunk) | light | moss green and sun gold on greenhouse cream; a night-garden dark mode |
 | [Dark Academia](#dark-academia) | light | parchment, walnut and brass with oxblood links; a lamp-lit dark mode |
-| [Art Deco](#art-deco) | light | gold leaf on ivory programme paper by day, on black lacquer by night |
 | [Blueprint](#blueprint) | light | a whiteprint by day (blue line on white) and a cyanotype by night (white line on Prussian blue) |
 | [Nordic Noir](#nordic-noir) | dark | cold slate and ice blue with one sodium-lamp amber; an overcast light mode |
-| [Cinematic](#cinematic) | dark | tungsten amber on near-black, cream titles; a warm paper light mode |
 | [Survey Map](#survey-map) | light | topographic sheet: paper, water blue, contour brown, a red route |
 | [Deep Space](#deep-space) | dark | sun gold, nebula violet and cyan on a navy void; a pale blue-grey day mode |
 
 **Reading the tables.** `accent (as text)` is the hue as a link or label on the page. `accent-fill` with `on-accent-fill` is a button or block. `band` with `on-band` is a full-width dark section (masthead, footer, hero) that keeps its color in both modes. `rule` is a divider and is not held to a contrast floor.
 
-**What was measured** (all twelve palettes, both modes; the last column is the weakest case)
+**What was measured** (all ten palettes, both modes; the last column is the weakest case)
 
 | Pair | Floor | Lowest measured | Where |
 |---|---|---|---|
 | `text-primary` on background or surface | 4.5:1 | 8.54:1 | Dark Academia, light |
 | `text-secondary` on background or surface | 4.5:1 | 5.50:1 | Solarpunk, light |
 | any `(as text)` accent on background or surface | 4.5:1 | 4.83:1 | Bauhaus, light |
-| `link` on background or surface | 4.5:1 | 7.50:1 | Cinematic, light |
+| `link` on background or surface | 4.5:1 | 8.19:1 | Dark Academia, light |
 | `on-accent-fill` on `accent-fill` | 4.5:1 | 5.58:1 | Bauhaus, light |
 | `on-band` on `band` | 4.5:1 | 11.77:1 | Solarpunk, light |
-| `focus` ring on background | 3:1 | 5.66:1 | Art Deco, light |
+| `focus` ring on background | 3:1 | 7.16:1 | Bauhaus, light |
 
 ---
 
@@ -139,24 +137,6 @@ Parchment, walnut and brass with oxblood links; a lamp-lit dark mode. Designed l
 | band | `#2b1a14` | `#120c09` |
 | on-band | `#f0e2c2` | `#f0e2c2` |
 
-## Art Deco
-
-Gold leaf on ivory programme paper by day, on black lacquer by night. Designed light-first.
-
-| Role | Light | Dark |
-|---|---|---|
-| background | `#f3ecdb` | `#0b0e14` |
-| surface | `#fbf7ec` | `#131822` |
-| text-primary | `#2d2920` | `#ddd3bc` |
-| text-secondary | `#574e40` | `#b0a58d` |
-| rule | `#c9b48a` | `#4a4230` |
-| accent (as text) | `#735310` | `#dcb86c` |
-| band | `#11151d` | `#07090d` |
-| on-band | `#efe4c8` | `#efe4c8` |
-| focus | `#0b5cad` | `#8cc2ff` |
-
-Gold on the band is `#dcb86c` in both modes; decorative gold leaf (rules, sunbursts) is `#b8923f` light, `#c9a256` dark.
-
 ## Blueprint
 
 A whiteprint by day (blue line on white) and a cyanotype by night (white line on Prussian blue). Designed light-first.
@@ -186,22 +166,6 @@ Cold slate and ice blue with one sodium-lamp amber; an overcast light mode. Desi
 | accent-fill | `#2c4d6f` | `#9cc3e6` |
 | on-accent-fill | `#ffffff` | `#0b1016` |
 | accent-2 (as text) | `#8a5412` | `#e0a85a` |
-
-## Cinematic
-
-Tungsten amber on near-black, cream titles; a warm paper light mode. Designed dark-first.
-
-| Role | Light | Dark |
-|---|---|---|
-| background | `#f5f1e8` | `#0c0c0f` |
-| surface | `#fbf8f1` | `#121216` |
-| text-primary | `#25231f` | `#efe9dc` |
-| text-secondary | `#57524a` | `#aaa396` |
-| rule | `#ddd5c3` | `#26262e` |
-| accent (as text) | `#8a4f06` | `#e8ae52` |
-| accent-fill | `#8a4f06` | `#e8ae52` |
-| on-accent-fill | `#fff8ec` | `#1a1206` |
-| link | `#364f6a` | `#f0c27a` |
 
 ## Survey Map
 

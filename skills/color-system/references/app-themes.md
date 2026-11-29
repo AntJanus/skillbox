@@ -1,6 +1,6 @@
-# App Themes — eight role-complete palettes (light + dark)
+# App Themes — five role-complete palettes (light + dark)
 
-Eight web-app themes taken from shipped apps. Each one was built from OKLCH seeds and then solved against its own grounds to WCAG AA, so the hexes below are final values: copy them as they are. They fill the same role contract as the palettes in [palettes.md](palettes.md), with the triad for every color already worked out.
+Five web-app themes taken from shipped apps. Each one was built from OKLCH seeds and then solved against its own grounds to WCAG AA, so the hexes below are final values: copy them as they are. They fill the same role contract as the palettes in [palettes.md](palettes.md), with the triad for every color already worked out.
 
 These are character themes. Reach for one when the app has a subject (a game, an archive, a notebook) and the neutral dashboard palettes would read as generic. For a dense data UI, Carbon ([carbon.md](carbon.md)) is still the default.
 
@@ -11,34 +11,31 @@ These are character themes. Reach for one when the app has a subject (a game, an
 | [Tournament Hall](#tournament-hall) | brass on bottle-green felt and pale sage | Game clients, scoreboards, anything that should feel like a club room |
 | [Walnut](#walnut) | amber-brown wood tones with a sage accent | Craft, hobby and catalogue apps that want warmth without orange |
 | [Cobalt](#cobalt) | deep blue with gold trim and a teal third hue | Competitive or ranked surfaces; the closest of the set to a conventional blue app |
-| [Heirloom](#heirloom) | oak green and amber on parchment, violet third hue | Archives, records, family and history apps |
-| [Sepia](#sepia) | walnut brown and faded teal on warm cream; cool slate at night | Photo albums and memoir; swings its neutrals cool in dark mode |
 | [Orchard](#orchard) | blossom pink with leaf green on a blush-white page | Lighter, friendlier record-keeping; the one pink-led palette here |
-| [Journal](#journal) | fountain-pen blue and ochre on cream paper; warm brown "lamplight" dark mode | Diaries, logs, care trackers; dark mode stays warm instead of going grey |
-| [Notebook](#notebook) | navy ink and ochre on cream paper; warm brown dark mode | Wikis, notes and long-form reading; ships eight highlighter pairs |
+| [Journal](#journal) | fountain-pen blue and ochre on cream paper; warm brown "lamplight" dark mode | Diaries, notes, logs and wikis; dark mode stays warm instead of going grey. Ships six identity inks and eight highlighter pairs |
 
 ## Reading the tables
 
 - **Roles** holds the neutrals and the hover fills. `surface-sunken` is the ground for wells, table headers and code blocks. `border` is a decorative divider; `border-strong` is the control edge that clears 3:1.
 - **Triads** use the same columns as palettes.md: `fill` + `on-fill` for buttons, `subtle` + `subtle-border` + `emphasis` for badges and callouts, `as text` for the hue as a link on the page.
-- The third brand hue is `info` in five themes. Heirloom, Sepia and Orchard carry a `tertiary` instead (a third identity color, not a status), so take `info` for those from the palette's own accent or from another library palette.
+- The third brand hue is `info` in four themes. Orchard carries a `tertiary` instead (a third identity color, not a status), so take its `info` from the palette's own accent or from another library palette.
 - Status colors (`error`, `success`, `warning`) ship a fill, a subtle ground, an emphasis label and a text value, but no `on-fill` and no `subtle-border`. The fill is the same in every theme by design. When a status fill needs a label, use white in light mode and the theme's `background` in dark mode; the measured floor for that is in the table below.
 
 ## What was measured
 
-Every pair below was computed from the published hexes for all eight themes in both modes. The last column is the weakest case.
+Every pair below was computed from the published hexes for all five themes in both modes. The last column is the weakest case.
 
 | Pair | Floor | Lowest measured | Where |
 |---|---|---|---|
-| `text-primary` on any of the four grounds | 4.5:1 | 9.54:1 | Notebook, dark |
-| `text-secondary` on any of the four grounds | 4.5:1 | 5.07:1 | Heirloom, light |
+| `text-primary` on any of the four grounds | 4.5:1 | 9.71:1 | Journal, dark |
+| `text-secondary` on any of the four grounds | 4.5:1 | 5.13:1 | Orchard, light |
 | `on-fill` on `fill` (primary, accent, third hue) | 4.5:1 | 4.62:1 | Journal, light |
 | `emphasis` on `subtle` (all six colors) | 4.5:1 | 6.14:1 | Tournament Hall, light |
 | `as text` on background, surface or surface-sunken | 4.5:1 | 4.60:1 | Cobalt, light |
 | `border-strong` on background or surface | 3:1 | 3.01:1 | Journal, light |
 | status `fill` against `surface` (dots, bars, icons) | 3:1 | 3.83:1 | Walnut, light |
 | white label on a status `fill`, light mode | 4.5:1 | 4.63:1 | Tournament Hall, light |
-| `background` as label on a status `fill`, dark mode | 4.5:1 | 5.83:1 | Notebook, dark |
+| `background` as label on a status `fill`, dark mode | 4.5:1 | 5.91:1 | Journal, dark |
 
 The reverse label choices fail: white on a dark-mode status fill reaches 2.38:1 at worst, and the page background on a light-mode status fill 3.44:1.
 
@@ -164,86 +161,6 @@ Deep blue with gold trim and a teal third hue. Competitive or ranked surfaces; t
 | success | `#72b875` | — | `#1b351c` | — | `#98df9a` | `#85cc87` |
 | warning | `#d09945` | — | `#3d290a` | — | `#f8bf6c` | `#e4ac59` |
 
-## Heirloom
-
-Oak green and amber on parchment, violet third hue. Archives, records, family and history apps.
-
-| Role | Light | Dark |
-|---|---|---|
-| background | `#fbf6ec` | `#0f1612` |
-| surface | `#fffdf8` | `#171e1a` |
-| surface-elevated | `#ffffff` | `#202724` |
-| surface-sunken | `#f2ece0` | `#09100d` |
-| border | `#dcd7cd` | `#323a36` |
-| border-strong | `#928d84` | `#616a66` |
-| text-primary | `#241f14` | `#e7edea` |
-| text-secondary | `#696356` | `#a1afa8` |
-| primary-hover | `#366e44` | `#9fd3a9` |
-| accent-hover | `#945300` | `#f6b56d` |
-| tertiary-hover | `#68548c` | `#ccb9f1` |
-
-**Light triads**
-
-| Color | fill | on-fill | subtle | subtle-border | emphasis | as text |
-|---|---|---|---|---|---|---|
-| primary | `#488055` | `#ffffff` | `#ddf2e0` | `#b7d3bb` | `#285935` | `#346c42` |
-| accent | `#a76400` | `#ffffff` | `#ffe6cb` | `#e7c39d` | `#753d00` | `#8c4b00` |
-| tertiary | `#7a659e` | `#ffffff` | `#eee7fe` | `#cfc4e4` | `#544273` | `#665189` |
-| error | `#ad524a` | — | `#ffe6e2` | — | `#8c352f` | `#9c443c` |
-| success | `#3e8343` | — | `#e0f5e0` | — | `#1e6626` | `#2f7434` |
-| warning | `#9a6500` | — | `#fdecd4` | — | `#7b4800` | `#8a5700` |
-
-**Dark triads**
-
-| Color | fill | on-fill | subtle | subtle-border | emphasis | as text |
-|---|---|---|---|---|---|---|
-| primary | `#87c293` | `#0f1612` | `#1f3423` | `#37563d` | `#a5daaf` | `#8ec899` |
-| accent | `#e7a04c` | `#0f1612` | `#412707` | `#694417` | `#fdbc73` | `#eea753` |
-| tertiary | `#baa4e2` | `#0f1612` | `#31293f` | `#514666` | `#d2bff8` | `#c0abe9` |
-| error | `#e6867b` | — | `#45221f` | — | `#ffaca0` | `#fb988d` |
-| success | `#72b875` | — | `#1b351c` | — | `#98df9a` | `#85cc87` |
-| warning | `#d09945` | — | `#3d290a` | — | `#f8bf6c` | `#e4ac59` |
-
-## Sepia
-
-Walnut brown and faded teal on warm cream; cool slate at night. Photo albums and memoir; swings its neutrals cool in dark mode.
-
-| Role | Light | Dark |
-|---|---|---|
-| background | `#fff5e3` | `#101418` |
-| surface | `#fffcf3` | `#181c20` |
-| surface-elevated | `#ffffff` | `#22262a` |
-| surface-sunken | `#fbead5` | `#0b0f13` |
-| border | `#e3d5c4` | `#34383d` |
-| border-strong | `#998d7d` | `#63686d` |
-| text-primary | `#2b1c06` | `#e8ebef` |
-| text-secondary | `#726048` | `#a4acb4` |
-| primary-hover | `#845334` | `#ebb89a` |
-| accent-hover | `#246b73` | `#93d0d8` |
-| tertiary-hover | `#804d6b` | `#e7b2cf` |
-
-**Light triads**
-
-| Color | fill | on-fill | subtle | subtle-border | emphasis | as text |
-|---|---|---|---|---|---|---|
-| primary | `#976445` | `#ffffff` | `#fbe6db` | `#e1c4b3` | `#6c4126` | `#815031` |
-| accent | `#387d85` | `#ffffff` | `#d9f0f3` | `#b1d2d5` | `#17575d` | `#216970` |
-| tertiary | `#935e7c` | `#ffffff` | `#fae4ef` | `#dfc1d0` | `#693c56` | `#7e4a68` |
-| error | `#ad524a` | — | `#ffe6e2` | — | `#8c352f` | `#9c443c` |
-| success | `#3e8343` | — | `#e0f5e0` | — | `#1e6626` | `#2f7434` |
-| warning | `#9a6500` | — | `#fdecd4` | — | `#7b4800` | `#8a5700` |
-
-**Dark triads**
-
-| Color | fill | on-fill | subtle | subtle-border | emphasis | as text |
-|---|---|---|---|---|---|---|
-| primary | `#dba382` | `#101418` | `#3c291d` | `#624635` | `#f1bea0` | `#e1a988` |
-| accent | `#7abec6` | `#101418` | `#193235` | `#305458` | `#9ad7de` | `#80c5cd` |
-| tertiary | `#d79dbd` | `#101418` | `#3b2632` | `#604353` | `#eeb8d5` | `#dda3c3` |
-| error | `#e6867b` | — | `#45221f` | — | `#ffaca0` | `#fb988d` |
-| success | `#72b875` | — | `#1b351c` | — | `#98df9a` | `#85cc87` |
-| warning | `#d09945` | — | `#3d290a` | — | `#f8bf6c` | `#e4ac59` |
-
 ## Orchard
 
 Blossom pink with leaf green on a blush-white page. Lighter, friendlier record-keeping; the one pink-led palette here.
@@ -286,7 +203,7 @@ Blossom pink with leaf green on a blush-white page. Lighter, friendlier record-k
 
 ## Journal
 
-Fountain-pen blue and ochre on cream paper; warm brown "lamplight" dark mode. Diaries, logs, care trackers; dark mode stays warm instead of going grey.
+Fountain-pen blue and ochre on cream paper; warm brown "lamplight" dark mode. Diaries, notes, logs and wikis; dark mode stays warm instead of going grey. Ships six identity inks and eight highlighter pairs.
 
 | Role | Light | Dark |
 |---|---|---|
@@ -337,47 +254,7 @@ Fountain-pen blue and ochre on cream paper; warm brown "lamplight" dark mode. Di
 
 Lowest measured: `ink` as text on background or surface 5.56:1, `on-ink` on `ink` 6.22:1.
 
-## Notebook
-
-Navy ink and ochre on cream paper; warm brown dark mode. Wikis, notes and long-form reading; ships eight highlighter pairs.
-
-| Role | Light | Dark |
-|---|---|---|
-| background | `#fbf7ec` | `#2b251a` |
-| surface | `#fffdf6` | `#342d1f` |
-| surface-elevated | `#fffdf6` | `#342d1f` |
-| surface-sunken | `#f1e8d0` | `#3c3425` |
-| border | `#d6c9a6` | `#4f4631` |
-| border-strong | `#948f82` | `#7f766b` |
-| text-primary | `#2a2621` | `#ede2c8` |
-| text-secondary | `#625948` | `#baae93` |
-| primary-hover | `#143981` | `#a6d5ff` |
-| accent-hover | `#815800` | `#e6bd78` |
-| info-hover | `#2f6590` | `#98caf6` |
-
-**Light triads**
-
-| Color | fill | on-fill | subtle | subtle-border | emphasis | as text |
-|---|---|---|---|---|---|---|
-| primary | `#234a95` | `#fffaf0` | `#dbecff` | `#b4cbf6` | `#284a8c` | `#1c3a78` |
-| accent | `#93690d` | `#ffffff` | `#f9e9cf` | `#dec7a3` | `#694500` | `#7e5500` |
-| info | `#4077a3` | `#ffffff` | `#daeeff` | `#b3cee7` | `#215176` | `#2c628d` |
-| error | `#ad524a` | — | `#ffe6e2` | — | `#8c352f` | `#9c443c` |
-| success | `#3e8343` | — | `#e0f5e0` | — | `#1e6626` | `#2f7434` |
-| warning | `#9a6500` | — | `#fdecd4` | — | `#7b4800` | `#8a5700` |
-
-**Dark triads**
-
-| Color | fill | on-fill | subtle | subtle-border | emphasis | as text |
-|---|---|---|---|---|---|---|
-| primary | `#a9c2f2` | `#14213d` | `#1d2d4b` | `#354c78` | `#a1cbff` | `#a9c2f2` |
-| accent | `#d6a95b` | `#1a120a` | `#3b2b0d` | `#60491f` | `#edc47e` | `#dcaf61` |
-| info | `#80b7e7` | `#1a120a` | `#1c3041` | `#335069` | `#9ed1fc` | `#86beee` |
-| error | `#e6867b` | — | `#45221f` | — | `#ffaca0` | `#fb988d` |
-| success | `#72b875` | — | `#1b351c` | — | `#98df9a` | `#85cc87` |
-| warning | `#d09945` | — | `#3d290a` | — | `#f8bf6c` | `#e4ac59` |
-
-**Eight highlighter pairs** — a ground and its label, for tags, sticky notes and colored blocks. Use the pairs together; a label is only measured against its own ground.
+**Eight highlighter pairs** — a ground and its label, for tags, sticky notes and colored blocks. Use the pairs together; a label is only measured against its own ground, so a pair holds on any page.
 
 | Highlighter | Light ground | Light label | Dark ground | Dark label |
 |---|---|---|---|---|

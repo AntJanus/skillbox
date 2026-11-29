@@ -559,23 +559,6 @@ Each ships a hero gradient plus roles. Use gradient as a hero background with li
 
 Gold `#c69b3c` is 7.69:1 on near-black — readable as text (the rare metallic that is).
 
-### Paper & Ink — warm paper + ink + terracotta accent · blogs, long-form, portfolios
-
-| Role | Light | Dark |
-|---|---|---|
-| background | `#faf8f3` | `#14110d` |
-| surface | `#ffffff` | `#1e1a15` |
-| text-primary | `#1a1a1a` | `#f2ede4` |
-| text-secondary | `#5c574e` | `#a8a092` |
-| primary | `#c2410c` | `#fb7c4a` |
-| accent | `#1a1a1a` | `#f2ede4` |
-| success | `#15803d` | `#34d399` |
-| warning | `#b45309` | `#fbbf24` |
-| error | `#b91c1c` | `#f87171` |
-| gradient | `#c2410c` → `#ea580c` | `#fb7c4a` → `#f59e0b` |
-
-Hairline/divider tone: `#c9c4b8` (light).
-
 ---
 
 ## Data Viz
@@ -584,9 +567,6 @@ Hairline/divider tone: `#c9c4b8` (light).
 
 **Hearthstead** — warm hearth/autumn
 `#B85C38` Terracotta · `#D8A23A` Honey Gold · `#7C8B52` Olive Sage · `#8E5A7A` Dusty Plum · `#C87941` Burnt Apricot · `#5F7A6B` Eucalyptus · `#A4473F` Brick Red · `#8B6F47` Walnut · `#6E5A8A` Heather · `#D07C7C` Dusty Rose · `#4F6F73` Slate Teal · `#6F4E37` Cocoa
-
-**Vintage Warm** — aged book / antique
-`#A95B44` Clay Ember · `#C99A46` Amber Wheat · `#6F8452` Moss Olive · `#7F617C` Mulberry Smoke · `#B8714C` Cinnamon · `#6E8C73` Pine Mist · `#944B3E` Russet · `#B98E5C` Caramel Bark · `#6A6288` Dusky Iris · `#C48686` Rosewood Blush · `#587378` Storm Teal · `#72513D` Chestnut
 
 **Glass Wall** — fog / coastline / glass (cool)
 `#5D7A8A` Fjord Blue · `#5F8B8C` Mist Teal · `#7A9587` Sage Frost · `#6A7196` Slate Indigo · `#7FB3B0` Sea Glass · `#7A93B2` Dusty Blue · `#4F6B73` Pine Blue · `#8A90B8` Periwinkle Smoke · `#8DB4A2` Cool Mint · `#5A97A0` Glacier Teal · `#617487` Blue Steel · `#9C9EC3` Lavender Mist
@@ -616,7 +596,6 @@ Hairline/divider tone: `#c9c4b8` (light).
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Alien Sun (clay↔teal) | `#8F3F35` | `#B25C49` | `#D18467` | `#E8B49B` | `#F3D9CA` | `#F4F1EA` | `#D5E5E0` | `#9FC7C0` | `#6FA5A0` | `#438286` | `#2E626D` |
 | Orchard Dusk (plum↔olive) | `#71435E` | `#965B78` | `#BD8098` | `#D8B0C0` | `#EBD7DF` | `#F2F0EC` | `#DCE6CB` | `#B6CF98` | `#8BAD65` | `#6F8845` | `#516B35` |
-| Coffee & Coolant (amber↔blue) | `#9B5D24` | `#BD7B32` | `#D99E54` | `#EBC585` | `#F4DFC0` | `#F2F1EE` | `#D4E1EA` | `#A9C3D5` | `#7FA4BF` | `#5B829E` | `#3F637D` |
 | Console & Window *(signature)* (amber-CRT↔glass-wall) | `#AE4F2C` | `#CC6F3A` | `#E89A53` | `#F4C488` | `#F9E1C0` | `#F4F0E7` | `#C9E0E9` | `#97C6D8` | `#5C9DC0` | `#3878A4` | `#1F5A88` |
 
 ---
@@ -659,4 +638,4 @@ bg `#1a1b26` · fg `#c0caf5` · cursor `#c0caf5` · selection `#283457`
 - Dusk / Driftwood / Meadow: generated for this library. Seed hues from the [Color Hunt 30-day popular feed](https://colorhunt.co/palettes/popular); scales built with the OKLCH recipe in build-your-own.md and solved against WCAG targets.
 - Data-viz sequential: matplotlib (viridis family), ColorBrewer (Blues, YlOrRd). Okabe-Ito: Color Universal Design.
 - TUI: official theme repos — ethanschoonover.com/solarized, nordtheme.com, catppuccin.com, draculatheme.com, enkia/tokyo-night.
-- Hearthstead/Vintage Warm/Glass Wall categorical and the diverging ramps: curated for this library; Lunar Valley & Console & Window are originals tuned to a warm-cozy-with-cool-edge aesthetic.
+- Hearthstead/Glass Wall categorical and the diverging ramps: curated for this library; Lunar Valley & Console & Window are originals tuned to a warm-cozy-with-cool-edge aesthetic.
