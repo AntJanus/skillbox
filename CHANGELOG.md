@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- **generate-skill** (7.0.0 → 7.0.1): `scripts/measure.py` declares PyYAML in an inline script metadata block (PEP 723), so `uv run scripts/measure.py` builds its own environment and no longer depends on PyYAML being installed in whichever `python3` is first on the PATH. Running it with `python3` still works when PyYAML is installed. The SKILL.md shows `uv run` first.
+- **rate-skill** (7.0.0 → 7.0.1): the scoring step runs `uv run <generate-skill>/scripts/measure.py score`, for the same reason.
+
 ## [11.1.0] - 2026-11-28
 
 color-system gains themes from recent app and site designs, then sheds the near-duplicates among them and in its older palettes. It ends at 2.2.0 with five character themes, nineteen scale themes and ten page palettes, each with a recomputed table of its weakest contrast case. No other skill changes.

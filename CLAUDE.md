@@ -34,10 +34,10 @@ Verified against `skills/` on 2026-11-11. Versions come from each SKILL.md's `me
 | `color-system` | 2.2.0 | Palettes, dark mode, contrast, chart and TUI color |
 | `deep-research` | 3.0.0 | Multi-source web research with cited synthesis |
 | `discuss` | 2.0.0 | Slash-only conversation mode (`disable-model-invocation: true`) |
-| `generate-skill` | 7.0.0 | Interactive SKILL.md builder — the authoring spec |
+| `generate-skill` | 7.0.1 | Interactive SKILL.md builder — the authoring spec |
 | `ideal-react-component` | 2.0.0 | React file layout and hooks antipatterns |
 | `local-first-app` | 5.0.0 | Single-user SQLite app, no accounts, no backend |
-| `rate-skill` | 7.0.0 | Grades a SKILL.md A–F — the grading rubric |
+| `rate-skill` | 7.0.1 | Grades a SKILL.md A–F — the grading rubric |
 | `record-tui` | 2.0.0 | VHS terminal/TUI demo recording |
 | `screenshot-local` | 2.0.0 | shot-scraper screenshots of local pages |
 | `setup-semantic-release` | 2.0.0 | semantic-release + conventional commits + commitlint |
@@ -55,8 +55,8 @@ Verified against `skills/` on 2026-11-11. Versions come from each SKILL.md's `me
 ```bash
 ./test-skills.sh                          # local structure check + Vercel Skills CLI discovery
 .github/scripts/validate-skills.sh skills/ # the CI validator (also runs locally)
-python3 skills/generate-skill/scripts/measure.py <path/to/SKILL.md>   # description chars, body lines, tokens
-python3 skills/generate-skill/scripts/measure.py score <7 category scores>  # rate-skill weighted grade
+uv run skills/generate-skill/scripts/measure.py <path/to/SKILL.md>   # description chars, body lines, tokens
+uv run skills/generate-skill/scripts/measure.py score <7 category scores>  # rate-skill weighted grade
 python3 eval/run_eval.py <skill> --fixture eval/fixtures/nextjs-app     # trigger-rate eval from the skill's EVAL.md
 python3 eval/run_eval.py <skill> --only positives --ref <tag>           # same queries against an older description (control)
 ```

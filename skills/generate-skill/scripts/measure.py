@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# /// script
+# requires-python = ">=3.9"
+# dependencies = ["pyyaml"]
+# ///
 """Report description length, body lines, and estimated body tokens for a SKILL.md,
 or (`score` mode) turn seven rate-skill category scores into the weighted table and letter."""
 import sys
@@ -38,7 +42,7 @@ if len(sys.argv) > 1 and sys.argv[1] == "score":
 try:
     import yaml
 except ModuleNotFoundError:
-    sys.exit("measure.py needs PyYAML: pip install pyyaml (or pipx/uv equivalent)")
+    sys.exit("measure.py needs PyYAML: run it with `uv run measure.py`, or pip install pyyaml")
 
 path = sys.argv[1] if len(sys.argv) > 1 else "SKILL.md"
 raw_text = open(path).read()

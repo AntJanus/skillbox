@@ -6,7 +6,7 @@ argument-hint: "<path/to/SKILL.md>"
 allowed-tools: Read, Glob, Grep, Bash(python3 *)
 metadata:
   author: Antonin Januska
-  version: "7.0.0"
+  version: "7.0.1"
 ---
 
 # Rate Skill
@@ -28,7 +28,7 @@ Grades one `SKILL.md` and returns a letter, weighted category scores, named stre
 2. Read the whole file. Parse frontmatter and body separately. Body lines are everything after the closing `---`, blank lines included (the blank line directly after it counts too) — the number `generate-skill/scripts/measure.py` reports — and body tokens are `chars / 4`.
 3. Detect the type — the same five `generate-skill` uses, so a generated skill is graded against the profile it was built from. When two profiles fit (reference vs technical, methodology vs auditing, automation vs technical), pick the one whose required sections the body already names; never choose the profile that penalizes a heading name. A per-turn conduct skill with no phases satisfies "Workflow (phased)" with any section that states the turn's order. State the type and the tie-break in the report.
 4. Check for an eval set (`EVAL.md` in `references/` or legacy `reference/`, or `evals/evals.json`) against **Eval set check**. Missing is a standing P1.
-5. Score each category 0–100, then run `python3 <generate-skill>/scripts/measure.py score <7 scores in rubric order>` for the weighted table and letter. Project the grade with P0 and P1 applied the same way.
+5. Score each category 0–100, then run `uv run <generate-skill>/scripts/measure.py score <7 scores in rubric order>` for the weighted table and letter. Project the grade with P0 and P1 applied the same way.
 6. Emit the report in the **Output Format** shape.
 
 ## Rubric (weights sum to 100)

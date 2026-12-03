@@ -6,7 +6,7 @@ argument-hint: "[skill-topic]"
 effort: high
 metadata:
   author: Antonin Januska
-  version: "7.0.0"
+  version: "7.0.1"
 ---
 
 # Generate Skill
@@ -51,7 +51,7 @@ Official sizing is "a few sentences to a short paragraph," hard cap 1024 chars. 
 <Third-person noun phrase>. Use whenever the user <wants/asks to> <trigger 1>, "<trigger 2>", or <trigger 3> — even if they don't explicitly mention <domain term>. Do NOT use this skill for <near-neighbor> — see <other-skill>.
 ```
 
-Show the draft, measure it (`python3 scripts/measure.py <path/to/SKILL.md>` reports description chars, body lines and estimated body tokens against their caps), iterate.
+Show the draft, measure it (`uv run scripts/measure.py <path/to/SKILL.md>`, or `python3` with PyYAML installed, reports description chars, body lines and estimated body tokens against their caps), iterate.
 
 - ✅ Distinctive noun in the first 50 chars
 - ✅ Imperative third person addressed to the agent — the skill, not "I"
