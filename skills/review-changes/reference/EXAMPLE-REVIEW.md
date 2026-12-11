@@ -1,6 +1,6 @@
 # Code Review — Worked REVIEW.md Example
 
-Full output example for the `code-review` skill. SKILL.md keeps a compact skeleton inline; this is the long-form rendering, showing the STRENGTHS block, the `## What to fix first` distillation, a correctness finding leading the report, and the nit tail held back by default. Header counts use placeholders (`N`/`M`/`X`…) because they depend on the actual run.
+Full output example for the `review-changes` skill. SKILL.md keeps a compact skeleton inline; this is the long-form rendering, showing the STRENGTHS block, the `## What to fix first` distillation, a correctness finding leading the report, and the nit tail held back by default. Header counts use placeholders (`N`/`M`/`X`…) because they depend on the actual run.
 
 The report is written to `REVIEW.md` at the repo root, always — even when clean.
 

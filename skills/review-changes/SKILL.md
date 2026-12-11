@@ -1,15 +1,15 @@
 ---
-name: code-review
+name: review-changes
 description: Use this skill to run a multi-agent code review of local changes whenever the user asks to "review my code", "review these changes", "do a code review", "check my changes before I commit", "review the whole repo", "review this in the background", or "review this PR I checked out locally" — even if they never say "review" and only ask whether the work is ready to ship or safe to commit. Reviews any local diff, including a pull request checked out into a worktree (`--branch origin/dev`). Prioritizes correctness over nitpicks and writes REVIEW.md. Do NOT use this skill to fetch and review an open PR by number from GitHub (use /review), for a security-specific pass (use /security-review), for grading a SKILL.md file (see rate-skill), or for a quality-only cleanup that does not hunt for bugs (see simplify).
 license: MIT
-argument-hint: "[path | --staged | --branch <base> | --repo [--blueprint <skill>]] [--background] [--nits]"
+argument-hint: "[path | --staged | --branch <base> | whole repo | --repo [--blueprint <skill>]] [--background] [--nits]"
 allowed-tools: Read, Write, Glob, Grep, Bash, Agent
 metadata:
   author: Antonin Januska
-  version: "3.0.0"
+  version: "4.0.0"
 ---
 
-# Code Review — Multi-Agent Local Review
+# Review Changes — Multi-Agent Local Review
 
 ## Overview
 
@@ -22,7 +22,7 @@ Runs narrow-lane reviewer agents in parallel, then a verifier that keeps only fi
 | Flag | Effect |
 |------|--------|
 | *(none)* / `path` / `--staged` / `--branch <base>` | Diff-scoped review (default fast path) |
-| `--repo` | Whole-repo review — every source file, not just the diff (conformance pass) |
+| `whole repo` / `--repo` | Whole-repo review — every source file, not just the diff (conformance pass). `/review-changes whole repo` and `--repo` are the same mode |
 | `--blueprint <skill>` | Judge architecture + ui-ux against a named blueprint skill (e.g. `local-first-app`), not the nearest sibling. Implies `--repo` unless a diff scope is also given |
 | `--background` | Run detached in a git worktree; keep working while it reviews (see [Background mode](#background-mode)) |
 | `--nits` | Also surface the suppressed hygiene/nit bucket. Off by default |
@@ -45,7 +45,7 @@ The lanes (full prompts in **[reference/AGENTS.md](./reference/AGENTS.md)** — 
 
 ## Phase 1: Scope detection
 
-Parse flags first. Resolve files to review, in priority order: `--repo` (all source under the repo, minus the excludes below) → explicit path arg → `--staged` (`git diff --cached`) → `--branch <base>` (`git diff <base>...HEAD`) → default (staged + unstaged, `git status --porcelain` + `git diff HEAD`) → fallback (feature branch, nothing dirty: `git diff main...HEAD`).
+Parse flags first; the words `whole repo` in the arguments mean `--repo`, never a path. Resolve files to review, in priority order: `--repo` (all source under the repo, minus the excludes below) → explicit path arg → `--staged` (`git diff --cached`) → `--branch <base>` (`git diff <base>...HEAD`) → default (staged + unstaged, `git status --porcelain` + `git diff HEAD`) → fallback (feature branch, nothing dirty: `git diff main...HEAD`).
 
 **Filter out** binary/image assets, generated files, build/dependency/venv output. **Do NOT filter** lockfiles, package manifests, env templates, or project docs — `hygiene` needs them. **Detect UI scope:** if the file list includes components/templates/styles/design-token files, include the **ui-ux** lane; otherwise skip it.
 
@@ -149,4 +149,4 @@ Empty scope, huge diffs, blueprint not found, worktree cleanup: **[reference/TRO
 
 ## Integration
 
-Pairs with `/security-review` (security), `/review` (fetching an open PR by number), `track-session` (track fixes), `typography` + `color-system` (the ui-ux lane's standard), and blueprint skills like `local-first-app` via `--blueprint`. Typical loop: edit → `/code-review` → read REVIEW.md, fix what's first → re-run (overwrites) → commit when clean. For a big pass, `/code-review --repo --blueprint <skill> --background` and keep working. **Reviewing incoming PRs:** check each PR out into its own worktree and run `--branch <base>` there, one delegated agent per PR — REVIEW.md lands in that worktree's root, so several PRs review concurrently without colliding. Each review is five or six agents (four or five lanes and the verifier), and every lane reads the whole diff, so three PRs at once is about twenty agents. Say the agent count before dispatching more than one PR. Add `REVIEW.md` to `.gitignore`. Not a replacement for CI linting or human PR review — a pre-commit pass that catches wrong answers linters miss.
+Pairs with `/security-review` (security), `/review` (fetching an open PR by number), `track-session` (track fixes), `typography` + `color-system` (the ui-ux lane's standard), and blueprint skills like `local-first-app` via `--blueprint`. Typical loop: edit → `/review-changes` → read REVIEW.md, fix what's first → re-run (overwrites) → commit when clean. For a big pass, `/review-changes --repo --blueprint <skill> --background` and keep working. **Reviewing incoming PRs:** check each PR out into its own worktree and run `--branch <base>` there, one delegated agent per PR — REVIEW.md lands in that worktree's root, so several PRs review concurrently without colliding. Each review is five or six agents (four or five lanes and the verifier), and every lane reads the whole diff, so three PRs at once is about twenty agents. Say the agent count before dispatching more than one PR. Add `REVIEW.md` to `.gitignore`. Not a replacement for CI linting or human PR review — a pre-commit pass that catches wrong answers linters miss.

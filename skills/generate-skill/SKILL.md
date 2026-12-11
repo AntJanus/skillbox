@@ -6,7 +6,7 @@ argument-hint: "[skill-topic]"
 effort: high
 metadata:
   author: Antonin Januska
-  version: "7.0.1"
+  version: "7.0.2"
 ---
 
 # Generate Skill
@@ -38,7 +38,7 @@ Use AskUserQuestion, one question at a time, for the Phase 1 answers the request
 ### Phase 1 — Discovery
 
 1. **Purpose.** One sentence: what job does this skill do?
-2. **Type**, which drives the body template: `methodology` (multi-step workflow — code-review, track-session) · `technical` (an API, format, or tool — docx, semantic-release) · `auditing` (grades an artifact — rate-skill, security-review) · `reference` (schemas, conventions, lookup tables — bigquery) · `automation` (a script or external command — screenshot-local).
+2. **Type**, which drives the body template: `methodology` (multi-step workflow — review-changes, track-session) · `technical` (an API, format, or tool — docx, semantic-release) · `auditing` (grades an artifact — rate-skill, security-review) · `reference` (schemas, conventions, lookup tables — bigquery) · `automation` (a script or external command — screenshot-local).
 3. **Trigger phrases.** 5+ verbatim phrases a real user would say. Push for naturalese: "create a skill", not "scaffold skill artifact".
 4. **Negative scope.** Which near-neighbors should this not steal from? Drives the `Do NOT use…` clause and the should-not-trigger half of the Phase 8 eval set.
 5. **Enforcement level.** Suggestion, guided (checklists), or strict (gated phases). Defaults: methodology and auditing = guided, technical/reference/automation = suggestion.

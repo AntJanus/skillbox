@@ -8,7 +8,7 @@ assignees: ''
 
 ## Skill Name
 
-Which skill has the issue? (e.g., `track-session`, `code-review`)
+Which skill has the issue? (e.g., `track-session`, `review-changes`)
 
 ## Describe the Bug
 

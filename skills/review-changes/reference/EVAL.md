@@ -1,8 +1,8 @@
-# code-review — Eval Set
+# review-changes — Eval Set
 
 Official-loop format (agentskills.io optimizing-descriptions): 19 queries, 10 should-trigger / 9 should-not-trigger, split 10 train / 9 validation. Shuffled once 2026-07-28; keep the split fixed across iterations. V9 was appended 2026-08-13 (see Notes) rather than reshuffled, so earlier measurements stay comparable.
 
-**Protocol:** run each query in a fresh Claude session ~3 times, from an empty working directory, and detect the Skill call by parsing the stream-json tool_use block (not by regex on the serialized input). Trigger rate = fraction of runs where code-review was invoked. A should-trigger query passes above 0.5; a should-not-trigger query passes below 0.5. Iterate the description on train failures only; select the variant with the best **validation** score.
+**Protocol:** run each query in a fresh Claude session ~3 times, from an empty working directory, and detect the Skill call by parsing the stream-json tool_use block (not by regex on the serialized input). Trigger rate = fraction of runs where review-changes was invoked. A should-trigger query passes above 0.5; a should-not-trigger query passes below 0.5. Iterate the description on train failures only; select the variant with the best **validation** score.
 
 ## Train (10)
 
@@ -43,6 +43,8 @@ Official-loop format (agentskills.io optimizing-descriptions): 19 queries, 10 sh
 | 2.2.0–2.5.0 (description unchanged since 2.1.0 except the V9 worktree clause, 2026-08-13) | — | not run | not run | — |
 
 ## Notes
+
+- **Renamed 2026-12-11** from `code-review` to `review-changes` (4.0.0), because the Claude Code built-in `/code-review` shadowed it. The description text did not change, but the name is part of what the model matches on, so measurements from before the rename are not a baseline for the new name.
 
 - T5 and V4 probe the coverage clause ("even if they never say 'review' and only ask whether the work is ready to ship or safe to commit"). Without it, an agent is likely to answer these conversationally instead of dispatching the lanes — they are the queries the clause exists for.
 - N1/V6 and N3/V5 test the two negative-scope clauses that matter most, because `/review`, `/security-review`, and rate-skill all share the verbs "review", "audit", and "check". Each appears in both halves so a description edit can't be tuned against one and regress the other.

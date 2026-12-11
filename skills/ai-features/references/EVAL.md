@@ -35,7 +35,7 @@ may not trigger even a well-described skill. Don't churn the description over th
 3. "point Claude Code at a local Ollama model" → harness configuration, not an app feature
 4. "design the settings screen for my tracker" → ui-ux-design
 5. "add a trash view so deletes can be undone" → local-first-app
-6. "review my changes before I commit" → code-review
+6. "review my changes before I commit" → review-changes
 
 ## Validation (8 — 4 should-trigger, 4 should-not)
 

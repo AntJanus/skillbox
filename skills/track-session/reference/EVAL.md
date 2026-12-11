@@ -15,7 +15,7 @@ Official-loop format (agentskills.io optimizing-descriptions): 19 queries, 9 sho
 | T5 | "I lost my SESSION_PROGRESS.md — can you rebuild it?" | trigger |
 | N1 | "add an item to the roadmap" | no (track-roadmap) |
 | N2 | "create a handoff doc for my teammate" | no (work-summary) |
-| N3 | "review my changes before I commit" | no (code-review) |
+| N3 | "review my changes before I commit" | no (review-changes) |
 | N4 | "save this file" | no (literal file write) |
 | N5 | "rate this skill" | no (rate-skill) |
 

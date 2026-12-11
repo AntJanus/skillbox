@@ -15,11 +15,11 @@ Official-loop format (agentskills.io optimizing-descriptions): 20 queries, 10 sh
 | T4 | "score this skill against current best practices" | trigger |
 | T5 | "how good is this skill file?" | trigger |
 | N1 | "create a skill for running database migrations" | no (generate-skill) |
-| N2 | "review my code before I commit" | no (code-review) |
+| N2 | "review my code before I commit" | no (review-changes) |
 | N3 | "write a SKILL.md for our deploy workflow" | no (generate-skill) |
 | N4 | "grade this essay for me" | no (unrelated) |
 | N5 | "audit the roadmap" | no (track-roadmap) |
-| N6 | "grade my pull request" | no (code-review) |
+| N6 | "grade my pull request" | no (review-changes) |
 
 ## Validation (8)
 
@@ -32,7 +32,7 @@ Official-loop format (agentskills.io optimizing-descriptions): 20 queries, 10 sh
 | V5 | "turn this workflow into a skill" | no (generate-skill) |
 | V6 | "review PR #123" | no (/review) |
 | V7 | "rate my resume" | no (unrelated) |
-| V8 | "score this pull request before merge" | no (code-review) |
+| V8 | "score this pull request before merge" | no (review-changes) |
 
 ## Results
 
@@ -47,5 +47,5 @@ Measured 2026-09-02, 6.1.0 (3 fresh sonnet sessions per query, `--max-turns 3`, 
 
 ## Notes
 
-- V3 deliberately borders code-review vocabulary ("check the quality") — it tests the negative-scope clause both ways.
+- V3 deliberately borders review-changes vocabulary ("check the quality") — it tests the negative-scope clause both ways.
 - rate-skill is a named tool in practice (mostly slash-invoked); low cold trigger rates on the vaguest phrasings (T5) fall under the official caveat about simple queries and are not automatically a description defect.

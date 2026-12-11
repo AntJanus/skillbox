@@ -1,6 +1,6 @@
 # Code Review — Troubleshooting
 
-Extended troubleshooting for the `code-review` skill. SKILL.md keeps the single most-common entry (report still too nitpicky) inline; everything else lives here.
+Extended troubleshooting for the `review-changes` skill. SKILL.md keeps the single most-common entry (report still too nitpicky) inline; everything else lives here.
 
 ---
 

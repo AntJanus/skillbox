@@ -1,12 +1,12 @@
 ---
 name: discuss
-description: Conversation mode. Use this skill whenever the user invokes /discuss to think a topic through — repository architecture, "how does X work", design tradeoffs, "is X a good idea", or any open question — and wants a position taken and defended rather than a command executed. Read-only — no file edits unless the user names the file. Stays on across topic changes until the user says "stop discuss". Do NOT use this skill to implement a change, to review code (see code-review), or to produce a cited research report (see deep-research).
+description: Conversation mode. Use this skill whenever the user invokes /discuss to think a topic through — repository architecture, "how does X work", design tradeoffs, "is X a good idea", or any open question — and wants a position taken and defended rather than a command executed. Read-only — no file edits unless the user names the file. Stays on across topic changes until the user says "stop discuss". Do NOT use this skill to implement a change, to review code (see review-changes), or to produce a cited research report (see deep-research).
 license: MIT
 argument-hint: "[topic]"
 disable-model-invocation: true
 metadata:
   author: Antonin Januska
-  version: "2.0.0"
+  version: "2.0.1"
 ---
 
 # Discuss
@@ -221,7 +221,7 @@ Why it works: one search answers the question, so no agent starts. The result be
 
 - **`i-have-adhd`** — supplies the formatting rules restated above. When both are loaded, it wins on conflict.
 - **`deep-research`** — escalate to it when the user wants a cited report rather than an answer in the conversation.
-- **`code-review`** — a discussion about code quality is not a review. Hand off when the user asks for findings on a diff.
+- **`review-changes`** — a discussion about code quality is not a review. Hand off when the user asks for findings on a diff.
 - **`artifact-design`** — load before publishing any artifact.
 
 Discussion informs a decision. It does not make one. The design call stays with the user.

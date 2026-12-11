@@ -1,6 +1,6 @@
 # Agent Prompt Skeletons
 
-Full prompts for the reviewer agents dispatched by `/code-review`. Each is self-contained because Agent-dispatched subagents start with no conversation context.
+Full prompts for the reviewer agents dispatched by `/review-changes`. Each is self-contained because Agent-dispatched subagents start with no conversation context.
 
 The lanes, by priority: **correctness** (wrong answers — the point of the review), **architecture** (structural soundness for the purpose), **testing** (coverage + assertion strength), **ui-ux** (readability/a11y, dispatched only when the diff touches UI), and **hygiene** (a single non-blocking sweep for secrets + dead code + drift). The first four are blocking and feed "what to fix first"; hygiene is suppressed unless `--nits`, except a real `[Secret]` which always surfaces.
 

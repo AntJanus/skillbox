@@ -14,7 +14,7 @@ Official-loop format (agentskills.io optimizing-descriptions): 18 queries, 9 sho
 | T4 | "pros and cons of event sourcing" | trigger |
 | T5 | "survey the landscape of open-source vector databases" | trigger |
 | N1 | "what's the current Node LTS version?" | no (single WebSearch fact) |
-| N2 | "review my changes before I commit" | no (code-review) |
+| N2 | "review my changes before I commit" | no (review-changes) |
 | N3 | "where is the auth middleware in this repo?" | no (Explore) |
 | N4 | "how do I center a div?" | no (trivial lookup) |
 | N5 | "what does this function do?" | no (repo-internal read) |

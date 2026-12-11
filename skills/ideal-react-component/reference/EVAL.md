@@ -14,7 +14,7 @@ Official-loop format (agentskills.io optimizing-descriptions): 20 queries, 10 sh
 | T4 | "this page is stuck in an infinite render loop" | trigger |
 | T5 | "pull the state out of this .tsx file into a custom hook" | trigger |
 | T6 | "this .jsx file is a mess, reorganize it" | trigger |
-| N1 | "review my code before I commit" | no (code-review) |
+| N1 | "review my code before I commit" | no (review-changes) |
 | N2 | "what hex colors should this dashboard use?" | no (color-system) |
 | N3 | "refactor this Express route handler" | no (non-React JS) |
 | N4 | "make this landing page look less generic" | no (frontend-design) |
@@ -46,6 +46,6 @@ Official-loop format (agentskills.io optimizing-descriptions): 20 queries, 10 sh
 ## Notes
 
 - T3, T4, V3, and V4 never say "React" — they probe the "even if they don't mention React by name" coverage clause, which is the main reason this description was widened in 1.8.0.
-- N1 and V6 are the code-review boundary; N3 and V7 are the plain-JavaScript boundary; N4 and V5 are the visual/design boundary. All three near-neighbors named in the negative-scope clause get two probes each.
+- N1 and V6 are the review-changes boundary; N3 and V7 are the plain-JavaScript boundary; N4 and V5 are the visual/design boundary. All three near-neighbors named in the negative-scope clause get two probes each.
 - V2 ("where should the handlers go") tests whether the structural half of the skill activates on layout questions, not just bug questions — the seven-section order is the answer, but the phrasing carries no hook vocabulary.
 - V8 borders local-first-app, which also generates React files; the distinguishing signal is app scaffolding vs. component structure.

@@ -19,7 +19,7 @@ Official-loop format (agentskills.io optimizing-descriptions): 22 queries, 13 sh
 | N1 | "resume work, pick up where I left off" | no (track-session) |
 | N2 | "summarize what we've done so far for a handoff doc" | no (work-summary) |
 | N3 | "save my progress before I stop" | no (track-session) |
-| N4 | "review my changes before I commit" | no (code-review) |
+| N4 | "review my changes before I commit" | no (review-changes) |
 | N5 | "add this idea to PROJECT_IDEAS.md" | no (backlog file, no roadmap) |
 
 ## Validation (9)

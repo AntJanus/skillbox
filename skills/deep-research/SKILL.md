@@ -1,12 +1,12 @@
 ---
 name: deep-research
-description: Use this skill for deep, multi-source web research with cited synthesis whenever the user wants to "research X", "deep research on Y", "deep dive on Z", "investigate this topic", "compare X and Y", "pros and cons of X", or "survey the landscape of Y" — even if they never say "research", any ask needing several independent sources cross-referenced and cited counts. Do NOT use this skill for a single fact one WebSearch answers, for reviewing code (see code-review), or for exploring files in the current repo (use Explore).
+description: Use this skill for deep, multi-source web research with cited synthesis whenever the user wants to "research X", "deep research on Y", "deep dive on Z", "investigate this topic", "compare X and Y", "pros and cons of X", or "survey the landscape of Y" — even if they never say "research", any ask needing several independent sources cross-referenced and cited counts. Do NOT use this skill for a single fact one WebSearch answers, for reviewing code (see review-changes), or for exploring files in the current repo (use Explore).
 license: MIT
 argument-hint: "<topic>"
 effort: high
 metadata:
   author: Antonin Januska
-  version: "3.0.0"
+  version: "3.0.1"
 ---
 
 # Deep Research

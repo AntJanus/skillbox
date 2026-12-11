@@ -32,7 +32,7 @@ Official-loop format (agentskills.io optimizing-descriptions): 24 queries, 12 sh
 | V3 | "our muted text is unreadable in dark mode — what hex should it be?" | trigger |
 | V4 | "what hex should success, warning, and error be?" | trigger |
 | V5 | "add axis labels and a tooltip to this chart" | no (dataviz) |
-| V6 | "review my CSS changes before I commit" | no (code-review) |
+| V6 | "review my CSS changes before I commit" | no (review-changes) |
 | V7 | "make this heading bigger and bolder" | no (typography) |
 | V8 | "optimize these images for the web" | no (out of scope) |
 | V9 | "I can't tell anything apart" | trigger |

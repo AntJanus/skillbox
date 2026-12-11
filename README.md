@@ -28,7 +28,7 @@ npx skills add antjanus/skillbox
 
 # Install specific skills
 npx skills add antjanus/skillbox@track-session
-npx skills add antjanus/skillbox@code-review
+npx skills add antjanus/skillbox@review-changes
 npx skills add antjanus/skillbox@ideal-react-component
 
 # Install globally (available in all projects)
@@ -71,7 +71,7 @@ git clone https://github.com/antjanus/skillbox.git .claude/skillbox
 # Symlink desired skills
 mkdir -p .claude/skills
 ln -s ../.claude/skillbox/skills/track-session .claude/skills/track-session
-ln -s ../.claude/skillbox/skills/code-review .claude/skills/code-review
+ln -s ../.claude/skillbox/skills/review-changes .claude/skills/review-changes
 ```
 </details>
 
@@ -100,7 +100,7 @@ curl -o .claude/skills/track-session/SKILL.md \
 | [📦 setup-semantic-release](#setup-semantic-release) | Automated versioning via conventional commits |
 | [📼 record-tui](#record-tui) | Polished terminal demo GIFs/MP4s with VHS |
 | [📸 screenshot-local](#screenshot-local) | Screenshot local dev servers with shot-scraper |
-| [🔍 code-review](#code-review) | Multi-agent local code review → `REVIEW.md` |
+| [🔍 review-changes](#review-changes) | Multi-agent local code review → `REVIEW.md` |
 | [🔬 deep-research](#deep-research) | Multi-source web research with cited synthesis |
 | [🎨 color-system](#color-system) | Curated color palettes + WCAG/APCA contrast guidance |
 | [🔠 typography](#typography) | Type systems, scale, rhythm + a readability floor |
@@ -243,23 +243,23 @@ Seven weighted categories (description quality, frontmatter validity, length & p
 [View Documentation](./skills/screenshot-local/SKILL.md)
 </details>
 
-### code-review
+### review-changes
 
 <details>
 <summary><b>Run a multi-agent code review over local changes — narrow-lane reviewers in parallel, then a verifier that keeps only findings with real impact, synthesized into a severity-tagged report.</b></summary>
 
-The lanes: correctness, architecture, testing, ui-ux (dispatched only when the scope touches UI), and a non-blocking hygiene sweep. Nits are suppressed by default; `--nits` surfaces them. Flags cover whole-repo (`--repo`), blueprint conformance (`--blueprint <skill>`), and detached runs (`--background`).
+The lanes: correctness, architecture, testing, ui-ux (dispatched only when the scope touches UI), and a non-blocking hygiene sweep. Nits are suppressed by default; `--nits` surfaces them. Flags cover whole-repo (`/review-changes whole repo`, or `--repo`), blueprint conformance (`--blueprint <skill>`), and detached runs (`--background`).
 
 **Use when:**
 - Self-reviewing a change before committing
 - Before opening a PR to flush issues you would fix anyway
 - After a large refactor to catch structural drift
-- Auditing a whole repo against a blueprint skill (`--repo --blueprint local-first-app`)
+- Auditing a whole repo (`/review-changes whole repo`), optionally against a blueprint skill (`--repo --blueprint local-first-app`)
 - Want to catch committed secrets, dead code, or doc/dep drift (hygiene)
 
 **Triggers:** When asked to "review my code", "review these changes", "do a code review", "check my changes before I commit", "review the whole repo", or "review this in the background"
 
-[View Documentation](./skills/code-review/SKILL.md)
+[View Documentation](./skills/review-changes/SKILL.md)
 </details>
 
 ### deep-research
@@ -419,7 +419,7 @@ Writes to a practical subset of ASD-STE100: 20-word instructions, 25-word descri
 
 **Triggers:** Type `/discuss [topic]`. It never auto-activates.
 
-Not for implementing a change, reviewing a diff (see [code-review](#code-review)), or a cited report (see [deep-research](#deep-research)).
+Not for implementing a change, reviewing a diff (see [review-changes](#review-changes)), or a cited report (see [deep-research](#deep-research)).
 
 [View Documentation](./skills/discuss/SKILL.md)
 </details>
@@ -432,7 +432,7 @@ Skills activate automatically when Claude detects relevant triggers:
 
 ```
 user: Can you review my changes before I commit?
-assistant: [Automatically activates code-review skill]
+assistant: [Automatically activates review-changes skill]
 ```
 
 ### Explicit Invocation
@@ -441,7 +441,7 @@ Call skills directly using slash commands:
 
 ```
 user: /track-session
-user: /code-review
+user: /review-changes
 user: /generate-skill database-migration
 ```
 

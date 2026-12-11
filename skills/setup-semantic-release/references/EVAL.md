@@ -16,7 +16,7 @@ Official-loop format (agentskills.io optimizing-descriptions): 18 queries, 9 sho
 | N1 | "update CHANGELOG.md and tag v1.2.0" | no (manual release flow) |
 | N2 | "set up a GitHub Actions workflow to run our tests" | no (CI generally) |
 | N3 | "write a commit message for these changes" | no (authoring, not setup) |
-| N4 | "review my changes before I commit" | no (code-review) |
+| N4 | "review my changes before I commit" | no (review-changes) |
 | N5 | "publish this package to npm" | no (publishing, not release automation) |
 
 ## Validation (8)

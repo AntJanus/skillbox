@@ -35,7 +35,7 @@ may not trigger even a well-described skill. Don't churn the description over th
 2. "fix the layout and spacing on this page" → frontend-design
 3. "add OAuth login and multi-tenant accounts" → out of scope (multi-user auth)
 4. "deploy this to Vercel with hosted Postgres" → out of scope (hosted/server DB)
-5. "review my code changes before I commit" → code-review
+5. "review my code changes before I commit" → review-changes
 6. "set up CI/CD for this repo" → out of scope
 
 ## Validation (8 — 4 should-trigger, 4 should-not)

@@ -1,12 +1,12 @@
 ---
 name: rate-skill
-description: Use this skill to grade a SKILL.md whenever the user wants to rate, audit, or score one. Triggers include "rate this skill", "grade this skill", "give my skill a letter grade", "audit my SKILL.md", "score this skill against best practices", or "is this SKILL.md up to spec", even if they don't use the word "rate". Returns a letter grade A-F, weighted category scores, and prioritized paste-ready patches. Do NOT use this skill for code review (see code-review) or for authoring a new skill (see generate-skill).
+description: Use this skill to grade a SKILL.md whenever the user wants to rate, audit, or score one. Triggers include "rate this skill", "grade this skill", "give my skill a letter grade", "audit my SKILL.md", "score this skill against best practices", or "is this SKILL.md up to spec", even if they don't use the word "rate". Returns a letter grade A-F, weighted category scores, and prioritized paste-ready patches. Do NOT use this skill for code review (see review-changes) or for authoring a new skill (see generate-skill).
 license: MIT
 argument-hint: "<path/to/SKILL.md>"
 allowed-tools: Read, Glob, Grep, Bash(python3 *)
 metadata:
   author: Antonin Januska
-  version: "7.0.1"
+  version: "7.0.2"
 ---
 
 # Rate Skill

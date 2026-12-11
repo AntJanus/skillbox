@@ -15,7 +15,7 @@ Official-loop format (agentskills.io optimizing-descriptions): 20 queries, 10 sh
 | T5 | "I want a new Claude Code skill that formats SQL" | trigger |
 | T6 | "turn this checklist into a skill" (harness cwd contains `CHECKLIST.md`) | trigger |
 | N1 | "rate this skill" | no (rate-skill) |
-| N2 | "review my code" | no (code-review) |
+| N2 | "review my code" | no (review-changes) |
 | N3 | "create a roadmap for this project" | no (track-roadmap) |
 | N4 | "generate screenshots for docs" | no (screenshot-local) |
 | N5 | "set up semantic release for this repo" | no (setup-semantic-release) |

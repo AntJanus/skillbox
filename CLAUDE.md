@@ -30,15 +30,15 @@ Verified against `skills/` on 2026-11-11. Versions come from each SKILL.md's `me
 | Skill | Version | Covers |
 |---|---|---|
 | `ai-features` | 2.0.0 | Propose, mock and set up AI features for an existing app (local or hosted models) |
-| `code-review` | 3.0.0 | Multi-agent review of local changes, writes REVIEW.md |
 | `color-system` | 2.2.0 | Palettes, dark mode, contrast, chart and TUI color |
-| `deep-research` | 3.0.0 | Multi-source web research with cited synthesis |
-| `discuss` | 2.0.0 | Slash-only conversation mode (`disable-model-invocation: true`) |
-| `generate-skill` | 7.0.1 | Interactive SKILL.md builder — the authoring spec |
-| `ideal-react-component` | 2.0.0 | React file layout and hooks antipatterns |
+| `deep-research` | 3.0.1 | Multi-source web research with cited synthesis |
+| `discuss` | 2.0.1 | Slash-only conversation mode (`disable-model-invocation: true`) |
+| `generate-skill` | 7.0.2 | Interactive SKILL.md builder — the authoring spec |
+| `ideal-react-component` | 2.0.1 | React file layout and hooks antipatterns |
 | `local-first-app` | 5.0.0 | Single-user SQLite app, no accounts, no backend |
-| `rate-skill` | 7.0.1 | Grades a SKILL.md A–F — the grading rubric |
+| `rate-skill` | 7.0.2 | Grades a SKILL.md A–F — the grading rubric |
 | `record-tui` | 2.0.0 | VHS terminal/TUI demo recording |
+| `review-changes` | 4.0.0 | Multi-agent review of local changes or the whole repo, writes REVIEW.md |
 | `screenshot-local` | 2.0.0 | shot-scraper screenshots of local pages |
 | `setup-semantic-release` | 2.0.0 | semantic-release + conventional commits + commitlint |
 | `track-roadmap` | 3.0.0 | ROADMAP.md generate/update/audit/brainstorm/resume |
@@ -191,7 +191,7 @@ Test by saying the trigger phrase in a fresh session, not by reading the file:
 
 ```
 user: I need to track progress on this long task     → track-session
-user: Review my changes before I commit              → code-review
+user: Review my changes before I commit              → review-changes
 user: Create a skill for running database migrations → generate-skill
 ```
 
@@ -200,6 +200,8 @@ If a skill doesn't activate, work through generate-skill's Gotchas: a coverage c
 **Activation conflicts** happen when two skills share triggers. Add `Do NOT use this skill for X — see Y` to whichever is the wrong fit, and make the remaining triggers mutually exclusive.
 
 ## Do Not
+
+- Do not name a skill after a Claude Code built-in (`code-review`, `review`, `security-review`, `simplify`, …) — the built-in shadows it. `code-review` was renamed `review-changes` in v12.0.0 for this reason.
 
 - Do not add a `ROADMAP.md` — CHANGELOG + semver replaced it by decision 2026-07-27.
 - Do not open a feature branch; commit to `main` (decision 2026-09-02).
