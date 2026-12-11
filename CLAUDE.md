@@ -13,7 +13,7 @@ SkillBox is a collection of utility skills for Claude Code and AI agents. Each s
 
 | | |
 |---|---|
-| Current release | **v11.1.0** (2026-11-28) |
+| Current release | **v12.0.0** (2026-12-11) |
 | Skills | **16** (see roster below) |
 | Install | `npx skills add antjanus/skillbox` |
 | Compatible with | Claude Code, Cursor, Cline, GitHub Copilot, and 40+ agents via [Vercel Skills](https://skills.sh) |
@@ -25,7 +25,7 @@ SkillBox is a collection of utility skills for Claude Code and AI agents. Each s
 
 ## Skill Roster
 
-Verified against `skills/` on 2026-11-11. Versions come from each SKILL.md's `metadata.version`.
+Verified against `skills/` on 2026-12-11. Versions come from each SKILL.md's `metadata.version`.
 
 | Skill | Version | Covers |
 |---|---|---|
@@ -218,6 +218,6 @@ Treat every issue working with SkillBox as an opportunity to update this file. T
 
 ---
 
-**Last Updated:** 2026-11-28
+**Last Updated:** 2026-12-11
 **Applies To:** Claude Code 2.1.258+
 **Source:** https://antjanus.com/ai/claude-code-best-practices

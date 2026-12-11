@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [12.0.0] - 2026-12-11
+
+`code-review` is renamed `review-changes`, because Claude Code's built-in `/code-review` shadowed it. This is the release's breaking change. `/review-changes whole repo` is a plain-words form of `--repo`. `generate-skill`'s `measure.py` now runs under `uv run` without PyYAML installed beforehand. 16 skills.
+
 ### Changed
 
 - **BREAKING — `code-review` is renamed `review-changes`** (3.0.0 → 4.0.0). Claude Code ships a built-in `/code-review`, which shadowed the skill. Invoke it as `/review-changes`; reinstall with `npx skills add antjanus/skillbox@review-changes` and remove the old `code-review` copy, which a reinstall does not delete. `/review-changes whole repo` now works as a plain-words form of `--repo`. The description, lanes, verifier and REVIEW.md output are unchanged.
