@@ -41,6 +41,10 @@ Official-loop format (agentskills.io optimizing-descriptions): 19 queries, 10 sh
 |---|---|---|---|---|
 | 2.1.0 (front-loaded "code review", coverage clause, 4-way negative scope) | 2026-07-28 | not run | 5/7 parsed (V1, V3 0.00 under max-turns bias; V4 unparsed) | — (baseline) |
 | 2.2.0–2.5.0 (description unchanged since 2.1.0 except the V9 worktree clause, 2026-08-13) | — | not run | not run | — |
+| 4.0.0 (renamed `review-changes`; description text unchanged) | 2026-12-11 | 4/5 queries (T5 0.00) | 5/9 queries (V1, V3, V4 0.00) | — (post-rename baseline) |
+
+
+**Measured 2026-12-11** (`eval/run_eval.py`, all 19 queries, 3 sonnet runs each, empty directory, 6 turns, no run hit max-turns): 15/19 queries pass, 15/30 positive runs trigger. The built-in `/code-review` was present in every session and was called only on N1 ("review PR #412"); it took no positive query, so the rename removed the collision rather than moving it. The four failures called no skill at all and answered directly: T5 and V4 are the indirect asks the coverage clause targets, V1 and V3 also scored 0.00 in the 2026-07-28 run. No control run against `v11.1.0` was made, so whether the new name itself shifts any rate is unmeasured.
 
 ## Notes
 
